@@ -1,0 +1,19 @@
+{
+  "$schema": "../process-package.schema.json",
+  "schemaVersion": 1,
+  "id": "build-documentation",
+  "title": "Build and verify the handbook website",
+  "purpose": "Convert the Markdown handbook into a searchable static HTML site and verify required reader features.",
+  "humanGuide": "../../docs/processes/build-documentation.md",
+  "skill": "../../skills/build-documentation/SKILL.md",
+  "automation": {
+    "windows": "../../scripts/build-site.ps1",
+    "bash": "../../scripts/build-site.sh"
+  },
+  "verification": "../../scripts/verify-site.py",
+  "example": "../../zensical.toml",
+  "platforms": ["Windows 11", "macOS with Bash", "Windows with WSL"],
+  "lastTested": "2026-12-23",
+  "status": "experimental",
+  "owner": "project maintainers"
+}

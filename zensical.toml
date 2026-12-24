@@ -1,0 +1,134 @@
+[project]
+site_name = "Practical Human-Led Multiagent AI Workflows"
+site_description = "A human guide to agents, tools, and GitHub"
+site_author = "Nathan Hanish"
+docs_dir = "docs"
+site_dir = "site"
+use_directory_urls = false
+copyright = "Handbook text and diagrams: CC BY 4.0. Code and reusable templates: MIT."
+nav = [
+  { "Start here" = "index.md" },
+  { "Part I — Begin" = [
+    { "1. Welcome: What You Can Build" = "handbook/01-welcome-what-you-can-build.md" },
+    { "2. Twenty Ideas You Need First" = "handbook/02-twenty-ideas-you-need-first.md" },
+    { "3. Choose the Right Kind of AI Help" = "handbook/03-choose-the-right-kind-of-ai-help.md" },
+  ] },
+  { "Part II — Prepare" = [
+    { "4. Your Working Environment" = "handbook/04-your-working-environment.md" },
+    { "5. Install and Verify the Essentials" = "handbook/05-install-and-verify-the-essentials.md" },
+    { "6. Safety Before Speed" = "handbook/06-safety-before-speed.md" },
+    { "7. Your First Hour" = "handbook/07-first-hour-make-review-save-and-undo-one-change.md" },
+  ] },
+  { "Part III — Durable Sessions" = [
+    { "8. Anatomy of a Dependable Session" = "handbook/08-anatomy-of-a-dependable-session.md" },
+    { "9. Why Sessions Forget" = "handbook/09-why-sessions-forget.md" },
+    { "10. The Continuity File Set" = "handbook/10-the-continuity-file-set.md" },
+    { "11. Start, Checkpoint, and End" = "handbook/11-start-checkpoint-and-end-a-session.md" },
+  ] },
+  { "Part IV — Agent Teams" = [
+    { "12. From One Agent to a Team" = "handbook/12-from-one-agent-to-a-team.md" },
+    { "13. The Coordinator Pattern" = "handbook/13-the-coordinator-pattern.md" },
+    { "14. Delegate Without Losing Control" = "handbook/14-delegate-without-losing-control.md" },
+    { "15. Review Adversarially" = "handbook/15-review-adversarially.md" },
+  ] },
+  { "Part V — Git and Human Review" = [
+    { "16. Git Without Mysticism" = "handbook/16-git-without-mysticism.md" },
+    { "17. Isolated Parallel Work" = "handbook/17-isolated-work-for-parallel-agents.md" },
+    { "18. Pull Requests People Can Review" = "handbook/18-pull-requests-humans-can-review.md" },
+  ] },
+  { "Part VI — Connect the Tools" = [
+    { "19. The Integration Method" = "handbook/19-the-integration-method.md" },
+    { "20. Local Models and Visual Workflows" = "handbook/20-connect-local-models-and-visual-workflows.md" },
+    { "21. Programmable Applications" = "handbook/21-control-programmable-applications.md" },
+  ] },
+  { "Part VII — Make It Repeatable" = [
+    { "22. Skills, Scripts, and Processes" = "handbook/22-skills-scripts-and-repeatable-processes.md" },
+    { "23. Tests and Evidence" = "handbook/23-tests-and-evidence-for-non-developers.md" },
+    { "24. Ground Claims Before Prose" = "handbook/24-ground-claims-before-polishing-prose.md" },
+  ] },
+  { "Part VIII — Human-Facing Work" = [
+    { "25. Present Information People Can Review" = "handbook/25-present-information-humans-can-understand-and-review.md" },
+  ] },
+  { "Part IX — Four Real Projects" = [
+    { "26. Super Synth Lab Instrument" = "handbook/26-case-study-super-synth-lab-instrument.md" },
+    { "27. GODOTSceneGenerator" = "handbook/27-case-study-godot-scene-generator.md" },
+    { "28. PDFRejuvenator" = "handbook/28-case-study-pdf-rejuvenator.md" },
+    { "29. Karaokeizer" = "handbook/29-case-study-karaokeizer.md" },
+  ] },
+  { "Part X — Publish and Improve" = [
+    { "30. Build a Reusable Repository" = "handbook/30-capstone-build-a-reusable-integration-repository.md" },
+    { "31. The Hub-and-Spoke System" = "handbook/31-the-hub-and-spoke-toolkit-system.md" },
+    { "32. Releases and Maintenance" = "handbook/32-releases-contributions-and-maintenance.md" },
+  ] },
+  { "Repeatable process standard" = "standards/repeatable-process-standard.md" },
+  { "Appendices" = [
+    { "A. Glossary" = "reference/glossary.md" },
+    { "B. Terminal and Shell Deep Dive" = "appendices/b-terminal-and-shell-deep-dive.md" },
+    { "C. Git and GitHub Command Reference" = "appendices/c-git-and-github-command-reference.md" },
+    { "D. File Formats and Schemas" = "appendices/d-file-formats-and-schemas.md" },
+    { "E. Models, Providers, and Local AI" = "appendices/e-models-providers-and-local-ai.md" },
+    { "F. Continuity Templates" = "appendices/f-continuity-templates.md" },
+    { "G. Agent Work-Package Templates" = "appendices/g-agent-work-package-and-review-templates.md" },
+    { "H. Safety and Permissions" = "appendices/h-safety-permissions-and-data-classification.md" },
+    { "I. Troubleshooting" = "appendices/i-troubleshooting.md" },
+    { "J. Sources and Tested Versions" = "reference/sources-and-versions.md" },
+    { "K. Coverage Map" = "appendices/k-reader-facing-coverage-map.md" },
+  ] },
+]
+
+extra_css = ["stylesheets/extra.css"]
+
+[project.theme]
+language = "en"
+features = [
+  "content.code.copy",
+  "content.footnote.tooltips",
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "toc.follow",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Use light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "indigo"
+accent = "teal"
+toggle.icon = "lucide/sun"
+toggle.name = "Use dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "indigo"
+accent = "teal"
+toggle.icon = "lucide/moon"
+toggle.name = "Use system preference"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+toc.permalink = true
+pymdownx.details = {}
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.snippets.auto_append = ["includes/abbreviations.md"]
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tasklist.custom_checkbox = true

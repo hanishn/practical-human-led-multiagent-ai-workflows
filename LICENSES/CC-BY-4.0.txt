@@ -1,0 +1,11 @@
+Creative Commons Attribution 4.0 International
+SPDX-License-Identifier: CC-BY-4.0
+
+Canonical license deed:
+https://creativecommons.org/licenses/by/4.0/
+
+Canonical legal code:
+https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+Creative Commons permits a URI or hyperlink to the Public License to be
+provided with licensed material. The canonical legal code above controls.

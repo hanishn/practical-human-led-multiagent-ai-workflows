@@ -1,0 +1,18 @@
+{
+  "$schema": "../process-package.schema.json",
+  "schemaVersion": 1,
+  "id": "review-human-facing-document",
+  "title": "Review a human-facing document",
+  "purpose": "Check sentence complexity, terminology, representation, accessibility, structured feedback, and adversarial-review readiness before presentation.",
+  "humanGuide": "../../docs/processes/review-human-facing-document.md",
+  "skill": "../../skills/review-human-facing-document/SKILL.md",
+  "automation": {
+    "crossPlatform": "../../scripts/check-human-facing-prose.py"
+  },
+  "verification": "../../scripts/check-human-facing-prose.py",
+  "example": "../../docs/handbook/02-twenty-ideas-you-need-first.md",
+  "platforms": ["Windows 11", "macOS with Bash", "Windows with WSL"],
+  "lastTested": "2026-12-23",
+  "status": "experimental",
+  "owner": "project maintainers"
+}

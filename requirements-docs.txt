@@ -1,0 +1,4 @@
+# Tested on Windows 11 with Python 3.12 on 2026-12-23.
+# Zensical is currently beta software; keep this pin until a later version is
+# deliberately tested and the generated site is reviewed again.
+zensical==0.1.7
