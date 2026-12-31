@@ -8,9 +8,9 @@ last_tested: "2026-12-23"
 
 # Control Programmable Applications
 
-Many creative applications already expose commands, scripts, plug-ins, or documented file formats. Use those interfaces before teaching an agent to click coordinates on a screen. A documented interface is easier to repeat, inspect, test, and recover.
+Imagine exporting the same kind of preview every week. An export command can take the input and output filenames directly. Your workflow can then run even when the app window moves.
 
-This chapter uses Audacity, Blender, GIMP, and Godot as patterns. The goal is not to memorize four products. It is to learn how to find and control the stable surface each application provides.
+You'll see how to choose a connection and check its output. The examples cover audio in Audacity, 3D scenes in Blender and Godot, and images in GIMP.
 
 You will choose the most dependable connection available and keep the original files recoverable.
 
@@ -29,7 +29,7 @@ Screen automation can fail when a window moves, a theme changes, or a dialog app
 
 ## Match the connection to the application {#c21-02}
 
-| Application | Stable surfaces to investigate | Example evidence |
+| Application | Ways to run the work | What you can inspect |
 |---|---|---|
 | Audacity | Macros, file import/export, scripting commands | exported audio, command transcript, listening notes |
 | Blender | Python API, command-line background mode, `.blend` files | saved scene, render, console log |

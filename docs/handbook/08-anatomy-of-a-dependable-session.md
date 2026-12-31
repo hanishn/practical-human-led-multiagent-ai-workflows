@@ -7,13 +7,11 @@ last_tested: "2026-12-23"
 
 # Anatomy of a Dependable Session
 
-A dependable session is a controlled loop, not a long conversation that happens to end.
-
-You will use a simple sequence that makes the goal, current work, checks, and next step visible.
+In the recipe exercise, you could open the file and check the one change you requested. A longer task needs the same clarity. Decide what would make you accept the result, check what the AI actually produced, and leave enough information to pick up where you stopped.
 
 ## Define the finish line first {#c08-finish}
 
-Write four items before implementation:
+Before asking the AI to make changes, write down what you will use to judge the result:
 
 - the result that should exist;
 - the boundaries that must hold;

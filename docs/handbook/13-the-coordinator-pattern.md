@@ -8,17 +8,13 @@ last_tested: "2026-12-23"
 
 # The Coordinator Pattern
 
-A coordinator turns one large request into smaller assignments and brings the results back together. It does not replace the person responsible for the project.
-
-This chapter continues the handbook example. Separate agents will draft, test, and review a Windows guide. Their work must remain separate until it is deliberately integrated.
-
-You will see what to delegate, what records to expect, and which decisions must return to you.
+Suppose you ask three agents to draft, test, and review a Windows guide. Someone has to make sure they use the same draft and that the requested fixes make it into the guide. You can give that job to a coordinator. You still decide what the team may do and whether to accept the result.
 
 ## You remain responsible for the project {#c13-01}
 
 The **project owner** is the person who controls the goal, publication decision, and acceptable risk.
 
-The **coordinator** is an agent or ordinary program that organizes other agents. It can prepare assignments, create workspaces, check progress records, and assemble an integration packet.
+The **coordinator** is an agent or ordinary program that organizes other agents. It can prepare assignments, check which version each worker used, and gather the proposed changes and test results for your review.
 
 When you use a coordinator, set two clear limits: it may not quietly widen the goal, and it must return consequential choices to you. This keeps organization with the coordinator and judgment with the person responsible for the result.
 

@@ -8,11 +8,9 @@ last_tested: "2026-12-23"
 
 # Case Study: PDFRejuvenator
 
-PDFRejuvenator converts PDF pages into editable review material. Its public workflow produces editable Scalable Vector Graphics (SVG) pages, preview images, a dashboard, and manifests. Later layers add private corpus intake, local search, vector retrieval, and citation-checked answer packets.[^pdf-readme]
+When you convert a PDF, a page can look readable even after its columns get scrambled or a table disappears. PDFRejuvenator keeps the original and gives you editable pages and preview images to compare with it. A dashboard and a record of each page help you find what still needs review.[^pdf-readme]
 
-The case study is useful because PDF conversion is never just “extract the text.” Layout and reading order matter. So do images, tables, rights, and privacy.
-
-You will see how to preserve the original while making uncertain conversion results easy to inspect and correct.
+The project also supports private document collections and local search. The same principle applies there: keep the source and make it possible to see where a result came from.
 
 ## The initial problem {#c28-problem}
 

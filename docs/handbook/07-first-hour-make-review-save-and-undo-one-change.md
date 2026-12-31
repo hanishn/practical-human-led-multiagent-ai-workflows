@@ -7,31 +7,32 @@ last_tested: "2026-12-23"
 
 # First Hour: Make, Review, Save, and Undo One Change
 
-This chapter completes one small loop. You will copy a practice project and record its starting state. Then you will request one change, inspect it, check it, save it, and restore the earlier version.
+You'll make an apple crisp recipe easier to read while keeping its ingredients and cooking instructions intact. You'll check the AI's edit on a practice copy. Then you'll use Git to save, undo, and restore it.
 
 ## Copy the practice project {#c07-copy}
 
-From the handbook repository root in PowerShell:
+If you're reading the website, open the [handbook repository](https://github.com/hanishn/practical-human-led-multiagent-ai-workflows). Under **Code**, choose `Download ZIP`. Unzip the download and open your shell in the folder that contains `examples`.
+
+If you have run the exercise before, pick a fresh destination name. Run the commands for your shell.
 
 ```powershell
 $destination = Join-Path $env:USERPROFILE 'Documents\recipe-guide-practice'
-Copy-Item -Recurse -LiteralPath '.\examples\recipe-guide' -Destination $destination
-Set-Location -LiteralPath $destination
-Get-ChildItem
+if (Test-Path -LiteralPath $destination) {
+    Write-Warning 'That practice folder already exists. Choose a fresh destination.'
+} else {
+    Copy-Item -Recurse -LiteralPath '.\examples\recipe-guide' -Destination $destination -ErrorAction Stop
+    Set-Location -LiteralPath $destination
+    Get-ChildItem
+}
 ```
 
 Expected result: `README.md`, `recipes`, and `tools` appear.
 
-!!! warning "Pause before continuing"
-
-    Confirm that the destination is a new practice folder. Do not overwrite another recipe folder.
-
 ### On a Mac with Bash
 
 ```bash
-cp -R ./examples/recipe-guide "$HOME/Documents/recipe-guide-practice"
-cd "$HOME/Documents/recipe-guide-practice"
-ls
+destination="$HOME/Documents/recipe-guide-practice"
+mkdir "$destination" && cp -R ./examples/recipe-guide/. "$destination/" && cd "$destination" && ls
 ```
 
 ### On Windows with WSL
@@ -39,12 +40,13 @@ ls
 Use a folder inside your WSL home for the simplest first run:
 
 ```bash
-cp -R ./examples/recipe-guide "$HOME/recipe-guide-practice"
-cd "$HOME/recipe-guide-practice"
-ls
+destination="$HOME/recipe-guide-practice"
+mkdir "$destination" && cp -R ./examples/recipe-guide/. "$destination/" && cd "$destination" && ls
 ```
 
 ## Record the starting version {#c07-start}
+
+Before running Git, confirm your shell is in the new practice folder. If the copy failed or you do not see the expected files, fix that first. The Git commands below are the same in PowerShell and Bash.
 
 ```powershell
 git init
@@ -55,10 +57,16 @@ git commit -m "Record practice recipe baseline"
 
 If Git requests your name and email, follow its printed instructions. Use your real configuration only on a computer and account you control.
 
-Run the supplied check:
+Run the supplied check. In Windows PowerShell:
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\check-recipes.ps1
+```
+
+In Bash on Mac or WSL:
+
+```bash
+bash ./tools/check-recipes.sh
 ```
 
 Expected result:
@@ -74,6 +82,8 @@ Use a normal model conversation or an agent with access only to this practice fo
 > In `recipes/apple-crisp.md`, make the method easier for a first-time cook to scan. Do not change ingredients, quantities, temperatures, or cooking times. Show the proposed change. Do not commit or publish anything.
 
 A plausible bad result adds an invented apple-slice thickness or changes the baking time. Those details sound helpful but alter the recipe.
+
+If you used a chat, apply the proposed wording to the practice file yourself. If you asked an agent for a proposal only, approve the wording you want and ask it to apply just that edit before you inspect the diff.
 
 ## Inspect before accepting {#c07-inspect}
 

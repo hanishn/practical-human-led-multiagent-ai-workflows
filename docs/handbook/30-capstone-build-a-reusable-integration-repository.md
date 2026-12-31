@@ -8,7 +8,7 @@ last_tested: "2026-12-23"
 
 # Capstone: Build a Reusable Integration Repository
 
-Your capstone is not a clever demonstration. It is a small public toolkit that another person can understand, test, and adapt without access to your private working files.
+For your capstone, build a small toolkit someone else can try using only the files you've chosen to share. Start with a local copy and a safe example. Decide whether to publish after you know someone can follow the instructions and check the result.
 
 Choose one repeated task. Good candidates connect existing software through a script, skill, or documented workflow. Examples include preparing audio for review, generating scenes, checking documents, or packaging a local model workflow.
 
@@ -63,15 +63,9 @@ The README explains the shortest safe path. Scripts perform repeatable actions. 
 
 ## Worked example: the preview packager {#c30-example}
 
-**Input:** a folder containing three public sample documents.
+Start with three public sample documents. The tool should create a preview for each one in a separate folder. Try pointing the output at the source folder during a test with disposable copies. The tool should refuse to write there.
 
-**Plausible failure:** the packager creates previews but writes them over the source files.
-
-**Inspectable evidence:** a manifest lists source hashes, output paths, command version, and validation status. A negative test confirms the tool refuses an output folder that contains source files.
-
-**Human decision:** the reviewer compares each preview with its source, confirms that the samples are publishable, and approves only the staged files.
-
-This example matters because it joins the code, evidence, and approval boundary. Removing any one of those pieces makes the toolkit harder to trust.
+Save a list that pairs each preview with its source and records the checks performed. You can then compare the previews with the originals and see if any are missing or wrong. Before sharing the toolkit, check that the sample documents are cleared for publication and inspect the exact files you plan to share.
 
 ## Support three terminal environments {#c30-platforms}
 

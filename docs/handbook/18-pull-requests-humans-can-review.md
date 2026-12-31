@@ -8,11 +8,7 @@ last_tested: "2026-12-23"
 
 # Pull Requests People Can Review
 
-A pull request should help a person decide whether a specific change belongs in the project. It should not make the reviewer reconstruct the goal from commits, agent messages, and test logs.
-
-This chapter turns the isolated Chapter 12 branch into a reviewable proposal on GitHub.
-
-You will learn what information lets another person understand the change without reconstructing the entire project history.
+You have a branch with changes to Chapter 12 and want someone to review it before it joins the handbook. In the pull request, explain what changed for the reader, why it matters, and what you checked. That gives the reviewer enough context to read the changes and decide whether to accept them.
 
 ## A pull request is a proposal, not a victory notice {#c18-01}
 
@@ -209,7 +205,7 @@ The checks may have exited successfully. They did not test the current pull-requ
 
 The reviewer requests changes and does not merge. The agent reruns the checks on `5bd991e`, repairs the fence, and pushes `777ca31`.
 
-The next review packet names `777ca31`. An independent reviewer confirms that the rendered page and report match that commit. The project owner then approves the content for merge. Publication remains a separate action.
+The agent runs the checks again on `777ca31` and links the fresh report. An independent reviewer confirms that the rendered page and report match that commit. The project owner can then decide whether to merge.
 
 ## Define ready to merge and ready to publish separately {#c18-11}
 
@@ -217,7 +213,7 @@ The next review packet names `777ca31`. An independent reviewer confirms that th
 
 **Ready to publish** means the resulting branch or release may be shared with its intended audience. Publication may require another build, privacy check, release note, or approval from the project owner.
 
-Do not let a merge button collapse these two decisions.
+Check what the merge will trigger. If your site deploys automatically when changes land on the target branch, complete the publication checks and get the necessary approval before merging.
 
 ## Give feedback on this chapter
 

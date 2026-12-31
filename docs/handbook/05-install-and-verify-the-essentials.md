@@ -7,19 +7,18 @@ last_tested: "2026-12-23"
 
 # Install and Verify the Essentials
 
-Install only what the first workflow needs. Verify each program before adding another one.
-
-You will install a small set of tools and confirm that each one works before moving on.
+In the first exercise, you'll edit one recipe, save the change locally, and undo it. Set up the tools for that exercise first. Checking them one at a time makes it easier to tell what went wrong if a command fails.
 
 ## What you need {#c05-needs}
 
 The main path uses:
 
 - Git for local version history;
-- a GitHub account for later sharing and review;
 - a plain-text editor;
 - PowerShell inside Windows Terminal; and
 - one model or agent product.
+
+You can create a GitHub account when you reach the sharing chapters.
 
 Codex is the tested agent path for this edition. The workflow does not depend on one provider. Claude, Gemini, Grok, and local models can fill similar roles. Future products can also work when they provide the required capabilities and evidence.
 
