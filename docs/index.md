@@ -36,7 +36,7 @@ This handbook teaches a practical way to direct AI work without pretending that 
 
 Read Parts I through III in order if this is your first agent-assisted project. After that, choose the route that matches your goal:
 
-- Parts IV and V cover continuity, teams, Git, and human review.
+- Part III shows how to resume interrupted work. Parts IV and V cover teams, Git, and human review.
 - Parts VI through VIII cover integrations, repeatability, testing, and presentation.
 - Part IX studies four public projects.
 - Part X turns the method into an adaptable toolkit.

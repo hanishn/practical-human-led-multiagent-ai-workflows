@@ -7,7 +7,7 @@ last_tested: "2026-12-23"
 
 # Why Sessions Forget
 
-A chat can feel continuous without being durable. Important project state must live somewhere you can inspect and load again.
+You can reopen a conversation and still lose track of which file the AI edited or which decision you approved. Keep those details with the project so you can check them the next time you sit down.
 
 ## A session has several failure points {#c09-failures}
 

@@ -8,9 +8,9 @@ last_tested: "2026-12-23"
 
 # Connect Local Models and Visual Workflows
 
-A local model can keep selected work on hardware you control. A visual workflow can make a complex generation process inspectable. Neither benefit appears automatically. You still need to trace data and record versions. Test hardware limits and save enough information for another person to reproduce the result.
+If you want to summarize a document on your own computer, start with a public sample. See how long it takes and check where the document goes before you try a private file. Ollama is the example for running a language model locally.
 
-This chapter uses Ollama for local language-model inference and ComfyUI for node-based visual workflows. Both can participate in ordinary scripted processes without giving an agent control of the entire computer.
+ComfyUI solves a different problem. It lets you see the steps of a visual workflow as connected blocks and save them for another run. In both examples, you'll test a small run before adding it to a larger project.
 
 ## Know why you want local processing {#c20-01}
 

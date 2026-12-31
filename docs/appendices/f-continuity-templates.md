@@ -20,13 +20,11 @@ Owner: OWNER
 Purpose: ONE SENTENCE
 Repository: PATH OR URL
 
-## Authority order
+## Project decisions
 
-1. Current human instruction
-2. This file
-3. START_HERE.md
-4. NEXT_SESSION.md
-5. Dated session notes
+Follow current instructions from the project owner and the boundaries below.
+For the current work, consult START_HERE.md and NEXT_SESSION.md.
+Check dated session notes for evidence about earlier work.
 
 ## Boundaries
 
@@ -45,7 +43,8 @@ Run: VALIDATION COMMAND
 
 ## Recovery
 
-If records conflict, stop and cite the conflicting statements.
+If records disagree about the work, inspect the current files and repeat safe checks.
+If permission or a decision is unclear, pause the affected action and ask the owner.
 ```
 
 ## `START_HERE.md`

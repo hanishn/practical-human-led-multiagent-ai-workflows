@@ -8,9 +8,7 @@ last_tested: "2026-12-23"
 
 # Skills, Scripts, and Repeatable Processes
 
-A successful chat is not yet a reusable process. The next run may use different files, forget a constraint, or produce a plausible result without completing the work. Repeatability requires instructions, executable steps, verification, examples, and clearly named decisions for the project owner.
-
-You will turn one successful run into a package that another person can understand, check, and repeat.
+You got a report out of an AI session. A week later, someone else tries to make the same report and discovers that the template lived in your personal folder. This chapter shows what to save so they can run the job and check the output. It also shows how to tell them when a decision needs your input.
 
 ## Give each part of the process one job {#c22-01}
 
@@ -30,7 +28,7 @@ A reusable process is not complete until it has:
 2. an agent skill;
 3. Windows automation and a Bash path where applicable;
 4. an objective verifier;
-5. a safe example or fixture;
+5. a safe sample input you can use to test the process;
 6. platform, version, owner, status, and last-tested metadata;
 7. a clean-folder reproduction test; and
 8. named decisions that require the project owner's approval.

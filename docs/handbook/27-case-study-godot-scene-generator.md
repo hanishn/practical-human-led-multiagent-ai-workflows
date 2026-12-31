@@ -8,11 +8,9 @@ last_tested: "2026-12-23"
 
 # Case Study: GODOTSceneGenerator
 
-GODOTSceneGenerator turns repeated game-engine setup into a source-controlled pipeline. It does not ask an agent to improvise a finished scene each time. The project uses Python generators and linters. Validators, captured images, and dashboards provide evidence.[^godot-readme]
+You can open a generated game scene and still find an empty window. GODOTSceneGenerator uses Python to build Godot projects from written specifications that can be saved in Git. It also keeps screenshots and checks what appears in parts of the image.[^godot-readme]
 
-The distinction matters. A convincing screenshot is not the same as a reusable generator. A generated project that opens once is not the same as a tested integration.
-
-You can apply this distinction whenever AI helps create files that another application must open and use.
+Use this example when you need to check both whether an application opened a generated file and whether the result looks the way you intended.
 
 ## The initial problem {#c27-problem}
 
