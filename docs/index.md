@@ -17,6 +17,8 @@ This handbook teaches a practical way to direct AI work without pretending that 
 
 [Open the **Glossary**](reference/glossary.md){ .md-button }
 
+[Find where each topic is covered](appendices/k-reader-facing-coverage-map.md#coverage-by-concern){ .md-button }
+
 !!! note "Who this is for"
 
     The primary reader is comfortable using a Windows PC but is not assumed to know programming, Git, GitHub, terminals, LLMs, or agents.

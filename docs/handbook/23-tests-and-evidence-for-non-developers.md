@@ -34,6 +34,8 @@ This statement is a **capability specification**. It describes observable behavi
 
 Not every project needs every category. Match the test to the risk.
 
+For a browser test, you can use a tool such as Playwright to open a generated page and check a link or a search result. Save an assertion result or a screenshot that shows what it found. A browser test and a person's acceptance check answer different questions. A link can work while its label still leaves a first-time reader guessing.
+
 ## Keep results that you can inspect {#c23-03}
 
 Useful evidence includes:
@@ -88,6 +90,19 @@ Some outcomes require sight, hearing, judgment, or real interaction. A manual ch
 - reviewer and date.
 
 Preserve partial results. “Three of five items passed; two not reviewed” is not the same as approval.
+
+### Build a checklist from a real task {#c23-checklist-builder}
+
+Give the agent the exact version to review, the expected behavior, and any known risks. Ask it to draft the checklist and leave observations and verdicts blank until somebody runs the checks. For example:
+
+> Draft checks a new reader can perform on the offline handbook without a terminal. Start at the home page and follow the coverage map to the instructions on restarting a session. For each check, give the starting point and one action. Add the expected result and leave space for evidence.
+
+| Check | Starting point | Action | Expected result | Verdict and evidence |
+|---|---|---|---|---|
+| NAV-01 | Local home page open in a browser | Follow the link to the coverage map | The map opens with section links | Not reviewed |
+| NAV-02 | Coverage map open | Follow the link about recovering a stale handoff | The recovery section opens in Chapter 11 | Not reviewed |
+
+Run the checks yourself when they depend on judgment. Use [the feedback guidance](25-present-information-humans-can-understand-and-review.md#c25-08) if you want the checklist to collect comments in a browser.
 
 **Figure 23.1: Evidence supports a decision**
 

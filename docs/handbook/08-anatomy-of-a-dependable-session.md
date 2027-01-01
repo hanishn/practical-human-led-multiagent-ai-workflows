@@ -57,6 +57,8 @@ Useful work packages name:
 
 Only one package should own a file at a time unless the collaboration method explicitly handles shared editing.
 
+For larger work, group related packages into a short round with a goal you can review together. This is sometimes called a **sprint**. Before starting the next round, decide what to accept and what to carry forward. Record any change to the process that would prevent the same problem next time.
+
 ## Separate making from reviewing {#c08-review}
 
 The maker knows what it intended. A reviewer looks at what actually exists.

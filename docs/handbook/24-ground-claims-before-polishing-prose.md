@@ -39,6 +39,8 @@ Current facts need dates. Software behavior, prices, licenses, model names, and 
 
 The ledger can be a Markdown table or structured file. Its purpose is to make unsupported certainty visible.
 
+For a document people will rely on, check each substantive claim in the working draft before polishing it. Record the test or source that supports it. If you cannot support a claim, qualify it, mark it for review, or remove it. When you rewrite for the reader, keep citations close to the claims they support.
+
 ## Record the alternatives and why one was chosen {#c24-04}
 
 If you recommend one library, name serious alternatives and the selection criteria. “Best” has no useful meaning without a task, platform, cost boundary, maintenance expectation, and evidence.

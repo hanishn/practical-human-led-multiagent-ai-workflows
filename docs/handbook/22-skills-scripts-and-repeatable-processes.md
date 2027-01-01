@@ -41,11 +41,15 @@ Use models for interpretation, comparison, drafting, and classification when tho
 
 Some scripts call models and therefore remain variable. Label those steps honestly. Save the model identity, inputs, settings, output, and evaluation evidence.
 
+For a Rust build, save the command and toolchain that produced the executable. An agent can study why a multithreaded job slows down. A benchmark script should repeat the same workload so you can compare changes. For audio synthesis, an agent can propose a change while a render script produces the clips and the reviewer listens to them.
+
 ## Check that the instructions were actually loaded {#c22-04}
 
 Placing a skill file in a repository does not prove that an agent read it. The workflow should identify required skills in project instructions and verify important requirements in outputs.
 
 For example, a document-review skill requires stable finding IDs and three independent review lenses. The review packet should contain those fields. A validator can reject a packet that omits them.
+
+If the instructions require a known script, have the agent save the command it ran and the result for the exact input. If it improvised a replacement, treat that run as an experiment. Ask it to run the documented process and compare the results before accepting the change.
 
 ## Repeat the process in a clean folder {#c22-05}
 
@@ -61,6 +65,8 @@ The clean-folder test captures:
 - expected and actual file lists.
 
 The package is not ready to share. The author moves the public template into the repository, updates the manifest, and repeats the test from another new folder. Only that clean run can show that the package works on its own.
+
+Say which kind of build you tested. An **incremental build** reuses work saved by an earlier run. A **clean build** starts without earlier generated output or build state. If you say “rebuild,” specify which one you mean. For a review, record which source version produced the output and keep the relevant log with it.
 
 ## Turn repeated mistakes into automatic checks {#c22-06}
 

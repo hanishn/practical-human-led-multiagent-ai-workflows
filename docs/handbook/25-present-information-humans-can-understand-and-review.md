@@ -108,6 +108,22 @@ reviewed_on: YYYY-MM-DD
 
 Allow comments on text, screenshots, diagrams, and test steps where practical. Preserve partial reviews without describing them as complete approval. Provide explicit save, resume, reset, undo, and export behavior in a review tool.
 
+For a browser checklist, let the reviewer attach a comment to a specific step or image. If you use a right-click menu, offer a visible control and a keyboard route for the same action. Give the reviewer a place to see all comments and a way to copy or export them as JSON. Confirm what reset clears so a reviewer can save their work first.
+
+Make the review console a visible summary of saved feedback. Show which build it applies to, how many checks remain unreviewed, and the last save or export status. Test the workflow by adding a comment, copying and exporting it, and reopening the saved review. Use a disposable review to check that reset clears only the selected review.
+
+An export can be as small as this:
+
+```json
+{
+  "target": "handbook-offline-demo",
+  "items": [
+    {"id": "NAV-01", "status": "pass", "comment": "The map opened."},
+    {"id": "NAV-02", "status": "not-reviewed", "comment": ""}
+  ]
+}
+```
+
 ## Connect feedback to the resulting change {#c25-09}
 
 Link each accepted change to the feedback item that motivated it. Record why feedback was rejected or deferred. Treat feedback as outdated when the version under review changes. If the change is substantial, begin a new review.
