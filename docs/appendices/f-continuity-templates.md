@@ -13,6 +13,8 @@ Copy only the template you need, then rewrite its labels in language that the pe
 
 ## `CANONICAL_START_HERE.md`
 
+The project owner writes or approves standing rules and can add to them directly. The lead agent maintains shared startup guidance within its assigned authority. Agents read this before working under those rules.
+
 ```markdown
 # Canonical project start
 
@@ -41,6 +43,12 @@ Check dated session notes for evidence about earlier work.
 Read START_HERE.md and NEXT_SESSION.md.
 Run: VALIDATION COMMAND
 
+## Changes to shared guidance
+
+- Date: DATE
+- Change and reason: DECISION OR RECURRENT PROBLEM AND LINKS TO SESSION NOTES
+- Owner approval: RECORD IF THE CHANGE AFFECTS OWNER-CONTROLLED RULES
+
 ## Recovery
 
 If records disagree about the work, inspect the current files and repeat safe checks.
@@ -48,6 +56,8 @@ If permission or a decision is unclear, pause the affected action and ask the ow
 ```
 
 ## `START_HERE.md`
+
+The lead agent maintains the route for each workspace. An agent arriving there reads it to find the files and checks that apply.
 
 ```markdown
 # Start here
@@ -61,6 +71,8 @@ Expected result: RESULT
 ```
 
 ## `NEXT_SESSION.md`
+
+The outgoing agent updates this. The incoming agent reads it to resume. The owner can add or correct a decision.
 
 ```markdown
 # Next session
@@ -79,6 +91,8 @@ Next action: ONE BOUNDED STEP
 ```
 
 ## Dated session note
+
+The working agent saves the evidence here. An incoming agent looks up relevant checks, and the lead agent uses the notes to review patterns across sessions.
 
 ```markdown
 # YYYY-MM-DD session note
@@ -104,6 +118,8 @@ Next action: ONE BOUNDED STEP
 
 ## Persona or role
 
+The owner or the agent assigned to define a role writes this. The agent performing that role reads it. Approved project permissions still apply.
+
 ```markdown
 # Role: NAME
 
@@ -121,6 +137,8 @@ Communication style: SHORT RULES
 Behavior never expands permission. A “bold” persona still may not publish or spend money without authority.
 
 ## Restart checklist
+
+The outgoing agent completes the checklist. The owner can ask to see the saved paths and the next action before restarting.
 
 ```markdown
 - [ ] Current path and Git status inspected

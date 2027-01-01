@@ -68,6 +68,8 @@ Periodically review issues, failed checks, release notes, and human feedback. Co
 
 Change the process once, then rerun it. A lesson that lives only in a chat transcript is likely to be relearned at full price.
 
+Include the team's [session-note review](11-start-checkpoint-and-end-a-session.md#c11-metacognition) in that maintenance. For a repeated permission stall, have the lead identify the action that requires a decision and the steps that can run safely before it. Put repeatable checks in a script and keep the approval at the point where it is needed.
+
 ## Archive honestly {#c32-archive}
 
 If maintenance stops, mark the repository archived or unsupported. Keep the last tested version and known risks visible. Point to a successor only when its maintainers agree that it is the successor.

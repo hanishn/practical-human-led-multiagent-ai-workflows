@@ -41,6 +41,8 @@ Your first specification should fit on one screen:
 | Success | Checks that can be repeated on a clean computer |
 | Human decision | What automation cannot approve |
 
+Add a short architecture note that traces an input through the tools to the output and lists where files or data cross a boundary. Write one use case for a normal run and one for recovery. Link each promised capability to the check that demonstrates it. Those notes give a reviewer somewhere to look when the script and the stated behavior disagree.
+
 ## Build a small repository {#c30-repository}
 
 Use a structure people can scan:

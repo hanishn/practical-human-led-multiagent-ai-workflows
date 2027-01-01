@@ -133,6 +133,25 @@ fail | pass-with-nits | pass
 ## Decision requested
 ```
 
+## Pull-request review skill {#pr-review-skill}
+
+Save this as the instructions for a recurring review. Give the reviewer the project goal and the exact version of the proposal.
+
+```markdown
+# Review a pull request
+
+1. Confirm the repository, base branch, and proposed commit.
+2. Read the request, related proposals, and the changed files.
+3. Match each important claim to evidence from the proposed commit.
+4. For each finding, name the affected file, consequence, and requested fix.
+5. Mark the verdict and any checks you could not complete.
+
+Return findings to the project owner. Post comments or approve the proposal
+only if the owner has authorized that action.
+```
+
+[Chapter 18](../handbook/18-pull-requests-humans-can-review.md#c18-09) explains how to perform the manual pass.
+
 ## Project-owner approval
 
 ```yaml

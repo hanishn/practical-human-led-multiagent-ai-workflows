@@ -87,6 +87,8 @@ An **agent harness** is the product or program that connects a model to its work
 
 Record the product as well as the model when investigating a surprising result. Ask what files were selected, which tools were available, and which instructions were applied.
 
+If the agent keeps choosing the same unsuitable tool, try a small comparison. Give two setups the same harmless input and goal. Ask each to show the instructions and tool calls that shaped its result. If one setup searched only open files, give it the exact folder and rerun the check before blaming the model.
+
 ## Worked check: locate before changing {#c04-example}
 
 You intend to edit `C:\Projects\recipe-guide`, but the terminal opens in `C:\Users\Alex`.

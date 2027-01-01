@@ -33,6 +33,8 @@ Prefer a short ladder of authority:
 
 Each step adds risk. Reading a public repository does not authorize posting an issue. Drafting a pull request description does not authorize opening the pull request. Possessing a credential does not authorize using it.
 
+Where the tools allow it, enforce those limits in the workspace, account, or command runner. For example, a reviewer can receive a read-only copy without publishing credentials. Check the boundary with a disposable file or a harmless denied operation before using real data. If the product cannot enforce a limit, use a narrower environment that can.
+
 ## Actions that require your decision
 
 Pause before a public or costly action. Do the same for actions that are destructive, difficult to reverse, or able to affect another person. Common examples include:

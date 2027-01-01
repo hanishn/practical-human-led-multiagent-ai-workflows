@@ -70,6 +70,8 @@ This boundary reduces accidental interference. It also makes evidence easier to 
 
 You can allow the coordinator to inspect the records needed for integration. That permission does not need to extend to unrelated files.
 
+Give the coordinator regular access to the session notes it needs for [periodic review](11-start-checkpoint-and-end-a-session.md#c11-metacognition). It can look for the same problem across workspaces and maintain the shared startup guidance you have authorized. Individual agents still only need access to the work and records you assign them.
+
 ## Use messages for alerts and files for durable facts {#c13-04}
 
 A message is useful for a short question or notification. A Markdown file is better for information that must survive a restart, support a review, or be compared later.
@@ -118,6 +120,8 @@ A **shell-launched worker** is a process started from a terminal. Its useful sta
 A **managed agent platform** provides product controls for creating, messaging, waiting for, or stopping agents. It may also impose concurrency limits and retain platform-specific records. OpenAI's current multi-agent documentation, for example, describes separate subagent context and a maximum-concurrency setting.[^openai-multi-agent]
 
 Neither form removes the need for durable records. A shell process can disappear. A managed session can time out or lose a connection. Recovery is easier when the target, permissions, and evidence path are written down.
+
+In our Clairvoyance projects, silent managed agents and recruits caused more trouble than shell workers. That was an observation about those projects. For a shell worker, have the coordinator check whether its process and log are still active. For a managed agent, have it compare the product's status with the last saved record. In either case, preserve partial work before reassigning the task.
 
 ## Worked example: the coordinator integrates the wrong draft {#c13-08}
 

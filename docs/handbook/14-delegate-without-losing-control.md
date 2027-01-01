@@ -12,9 +12,11 @@ Delegation should reduce a person's workload without hiding the decisions that m
 
 This chapter uses a broken-link investigation in the public handbook. You will decide what to keep in the main session and what to give a specialist.
 
-## Keep short mechanical actions with the owner {#c14-01}
+## Keep short mechanical actions in the main session {#c14-01}
 
 A **mechanical action** follows specified steps and produces an easily checked result. Copying an approved file, running a known script, or checking Git status usually belongs in the main session.
+
+The main agent can perform those actions with the permissions you assigned. You decide where a copy may go or whether a command may run when the existing rules leave that open.
 
 Delegating a ten-second action can cost more than doing it. You still have to describe the task and wait for the result. Then you must inspect it and return to the original work.
 
@@ -38,6 +40,8 @@ Good candidates include:
 - reviewing a result from an adversarial perspective.
 
 Some agent systems support a manager that calls specialists for specific tasks while keeping ownership of the final response.[^openai-orchestration] The product mechanism matters less than the assignment and its limits.
+
+When a specialist reviews many images or a large collection of files, ask it for a short report with references to the specific items it checked. Keep the source material available for spot checks. The main session can then compare findings without carrying every image or file into its conversation.
 
 ## Decide whether delegation will actually help {#c14-03}
 
@@ -120,6 +124,8 @@ Do not present a busy person with six unresolved design choices. Ask the first b
 > The official page has moved, but the replacement changes the recommended setup. I recommend keeping the current wording and marking the link for revision until the setup can be retested. Should the team follow that safer path, or update the guidance now and schedule a new command test?
 
 This question states the conflict, gives a recommendation, and explains the consequence. After the answer, record it in the work package or decision log.
+
+If several agents investigated the choice, have the coordinator bring you one recommendation and the strongest reason to choose differently. Ask for the evidence behind any material disagreement. You can make the decision without having to compare several full reports.
 
 ## Avoid duplicate work and review theater {#c14-08}
 
