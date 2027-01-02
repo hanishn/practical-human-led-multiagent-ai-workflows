@@ -72,7 +72,7 @@ nav = [
     { "H. Safety and Permissions" = "appendices/h-safety-permissions-and-data-classification.md" },
     { "I. Troubleshooting" = "appendices/i-troubleshooting.md" },
     { "J. Sources and Tested Versions" = "reference/sources-and-versions.md" },
-    { "K. Coverage Map" = "appendices/k-reader-facing-coverage-map.md" },
+    { "K. Topic Index" = "appendices/k-reader-facing-coverage-map.md" },
   ] },
 ]
 

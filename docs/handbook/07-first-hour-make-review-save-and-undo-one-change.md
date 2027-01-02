@@ -128,7 +128,7 @@ git revert --no-edit HEAD
 
 ## Record the session {#c07-note}
 
-Create `NEXT_SESSION.md` with four facts:
+If an agent worked on the practice copy, ask it to write `NEXT_SESSION.md` from what it can verify. If you worked in chat and applied the edit yourself, you can write this short note. Either way, the next person or agent can use it to find out what happened:
 
 ```markdown
 # Next session

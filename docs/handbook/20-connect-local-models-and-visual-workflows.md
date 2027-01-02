@@ -62,7 +62,7 @@ For example, a script may ask a model to propose alt text for public images. The
 
 ComfyUI is an open-source, node-based interface and inference engine for visual AI. Nodes represent operations; links carry data between them. ComfyUI can run locally, on a server, or through hosted services.[^comfy-overview] The phrase “a ComfyUI workflow” does not tell you where data went.
 
-Save the workflow definition and the versions of models and custom nodes. Add input assets, the random seed when applicable, output settings, and the generated result. A screenshot of the graph is helpful orientation, but it is not a runnable workflow.
+The person or agent that sets up the graph saves the workflow definition. The run script or operator records the model versions, input references, and settings. Save the generated result so another operator can rerun the workflow and a reviewer can compare the output. A screenshot can help both find their way around the graph.
 
 **Figure 20.1: A recorded visual workflow**
 

@@ -26,7 +26,7 @@ For this handbook, keep linked worktrees inside the repository's ignored `.git-w
 
 ## Assign the branch, files, and output before creating the workspace {#c17-02}
 
-Record one ownership row per agent:
+Have the lead agent record one ownership row per agent. Each working agent reads its own row before editing. You can review the table to spot overlap or permissions that are too broad:
 
 | Agent | Branch | Workspace | Owned files | Required output |
 |---|---|---|---|---|
@@ -102,7 +102,7 @@ git commit -m 'docs: add guide to multi-agent team shapes'
 
 Push or open a pull request only after checking the destination and receiving the required authorization.
 
-Ask the integration reviewer to inspect each pull request independently. If Pull Request B depends on A, record that dependency and review them in order.
+Have an independent reviewer inspect each pull request. If the second depends on the first, the lead agent records that relationship and gives the reviewer the intended order. The working agents correct their own changes. You decide what can merge.
 
 ## Resolve conflicts without erasing another agent's work {#c17-06}
 

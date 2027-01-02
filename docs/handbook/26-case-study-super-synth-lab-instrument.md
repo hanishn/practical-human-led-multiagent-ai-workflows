@@ -46,7 +46,7 @@ The public history contains a commit named “Restore SSLI build version authori
 
 The failure pattern is ordinary and dangerous. A version string may be copied into an HTML shell, a service worker, and a cache name. One copy can be forgotten. The product may appear updated while a browser still loads older assets.
 
-The repair made one file authoritative. The build reads that version and injects it into generated outputs. The test checks that source templates use placeholders instead of copied numbers.
+The maintainer sets the version in `version.json`. The build reads that file and writes the version into the browser output. The test reads the source templates to check that they use placeholders. A release reviewer can compare the generated result with the version set by the maintainer.
 
 ## What the checks show—and what a person still decides {#c26-decision}
 

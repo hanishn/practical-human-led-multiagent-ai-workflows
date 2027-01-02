@@ -65,7 +65,7 @@ Inspect the rendered HTML rather than only the Markdown source. Check desktop an
 
 ### The AI keeps losing context
 
-Open the canonical start file and the latest handoff. Verify that they identify the current goal, current documents, recent decisions, tests, blockers, and next action. A larger prompt is not a substitute for maintained continuity files.
+Ask the agent to name the start files and handoff it actually read. Have it show the current target and next action. If it finds an old record, the lead agent repairs the startup link or has the outgoing agent update the handoff. You supply any decision that the records cannot establish.
 
 ### Windows works but Mac or WSL fails
 

@@ -16,7 +16,7 @@ This chapter reviews the Windows guide from the previous examples. The guide loo
 
 The maker knows what the work was meant to say. That knowledge makes missing steps and ambiguous phrases easier to overlook.
 
-An **independent reviewer** receives a frozen target and review criteria. The reviewer does not edit the candidate during the review.
+An **independent reviewer** is a person or agent who did not make the candidate. The reviewer reads a saved version and the review criteria, then writes findings in a separate report. The working agent makes any repairs. You decide whether to accept the repaired version.
 
 Independence is not guaranteed by starting another agent. A second agent can repeat the same assumptions, especially when it receives the maker's conclusion.
 
@@ -26,7 +26,7 @@ Give the reviewer the goal and supporting material without announcing that the w
 
 A **frozen target** is an exact version that will not change during one review round. Use a Git commit, file hash, dated build folder, or another stable identifier.
 
-An **evidence pack** contains the material needed to check claims about that target:
+The working agent saves the candidate and the raw check results. The lead agent puts the relevant material together in a short record for the reviewer. This is the **evidence pack**. If there is no lead, ask the working agent to assemble it. It contains:
 
 - exact file or build identifier;
 - requirements and known risks;
@@ -70,7 +70,7 @@ flowchart TD
     GATE -->|no| OWNER
 ```
 
-> **Text equivalent:** A maker freezes a candidate and assembles an evidence pack. Technical, beginner, and safety reviewers inspect that same target. If any minor-or-worse finding remains, the work returns to the maker. Only a round with no such finding proceeds to human review.
+> **Text equivalent:** The working agent saves the candidate with its evidence. Independent reviewers examine the same version from technical, beginner, and safety perspectives. The working agent repairs problems and the reviewers check the revised version. When required fixes are verified, the lead presents the result to the project owner for a decision.
 
 Reviewers may use different tools. Ask each reviewer to identify the exact location and supporting material behind every finding so that you can check it yourself.
 
@@ -88,7 +88,7 @@ Use this cycle:
 6. Recheck the repaired areas and likely side effects.
 7. Run a fresh final check.
 
-Keep a short finding ledger. A fixed item remains visible until a later round verifies it.
+The independent reviewer records findings. The lead agent maintains a short list showing which are still open, which the working agent says it fixed, and which the reviewer verified. You can use that list to see why a finding was deferred before deciding whether to accept the result.
 
 ```text
 ID       Severity  Finding                         Status

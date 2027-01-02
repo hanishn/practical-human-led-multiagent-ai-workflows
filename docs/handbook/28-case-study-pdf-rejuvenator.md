@@ -16,7 +16,7 @@ The project also supports private document collections and local search. The sam
 
 A PDF may contain live text or scanned images. It may also use unusual fonts and multi-column pages. A conversion can look plausible while changing reading order or losing a table. Private books can also produce searchable text and indexes that must not enter a public repository.
 
-The desired result was therefore a review packet, not an invisible one-step conversion.
+The person checking the conversion needs to compare the original page with the editable result and its preview. The conversion creates those review files, and the dashboard links to them.
 
 ## The workflow {#c28-workflow}
 
@@ -47,7 +47,7 @@ A second public failure is visible in project history. After native Word convers
 
 ## What the checks show—and what a person still decides {#c28-decision}
 
-For each converted page, a reviewer can inspect the editable SVG and preview PNG. The reviewer can also compare the manifest status with the source page. Native Word conversion writes a source hash receipt and refuses correction rules tied to a different source hash.[^pdf-docx]
+For each page, the reviewer opens the preview and editable file and compares them with the source. The reviewer's corrections belong with the copy under review. The native Word converter records an identifier for the source file and rejects correction rules for a different source. The project owner decides which inputs and outputs may be shared.[^pdf-docx]
 
 You decide whether reading order, tables, and visual meaning survived. The scrubber can reject known private patterns and unapproved binary files. It cannot establish ownership of arbitrary prose or text embedded in images. Publication still requires review of the proposed files and their provenance.
 

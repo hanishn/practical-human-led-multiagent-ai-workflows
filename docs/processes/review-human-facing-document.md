@@ -26,6 +26,11 @@ Every narrative chapter must follow the same contract:
 7. End every chapter with the same plain-language invitation to identify confusing material. Do not address an internal reviewer or demand a structured verdict from a casual reader.
 8. Keep examples concrete. State what the person is trying to accomplish, what can go wrong, what the checks reveal, and what the person still decides.
 9. In any procedure involving agents, identify who reads, writes, verifies, and approves the important records. Read imperative sentences as a checklist for the person. If an item belongs to an agent, name the agent and say what the person needs to see or decide.
+10. Review navigation and appendices as if you opened the handbook without access to the conversations that produced it. Keep private review questions and coverage findings in review records. Public headings and link labels should describe what a reader can find there.
+
+## Who handles each review record
+
+The working author edits the Markdown. The build script generates the HTML, and the prose checker reports testable issues. Independent reviewers read the source and the rendered pages and write findings separately. The lead agent gathers findings, assigns fixes, and records which ones were verified. The project owner reads the result and decides whether to accept or publish it.
 
 ## Repeatable procedure
 

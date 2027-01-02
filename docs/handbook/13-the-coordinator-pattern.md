@@ -16,6 +16,8 @@ The **project owner** is the person who controls the goal, publication decision,
 
 The **coordinator** is an agent or ordinary program that organizes other agents. It can prepare assignments, check which version each worker used, and gather the proposed changes and test results for your review.
 
+When an agent fills this role, this handbook calls it the **lead agent**. Some teams call it the master agent. The working agents produce the changes and test results. The independent reviewer checks a saved version and reports findings. You decide what to accept and what the lead may do with it.
+
 When you use a coordinator, set two clear limits: it may not quietly widen the goal, and it must return consequential choices to you. This keeps organization with the coordinator and judgment with the person responsible for the result.
 
 **Figure 13.1: Ownership and permission flow**
@@ -59,6 +61,8 @@ Stop when: a command could alter an account, publish data, or delete existing wo
 ```
 
 The commit identifier freezes the target. The write rule prevents the tester from quietly repairing the file it is meant to judge.
+
+The lead agent writes the assignment from the goal and permissions you set. The tester reads it and writes the named test report. The lead checks the version in the report before sending it to the independent reviewer with the guide. If the tester finds a defect, the writer revises the guide and the reviewer checks the new version.
 
 ## Deny access until the job requires it {#c13-03}
 

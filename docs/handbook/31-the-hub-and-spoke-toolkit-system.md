@@ -45,7 +45,7 @@ Text equivalent: the handbook links to six independent toolkit categories. The t
 
 ## Give every spoke a small public card {#c31-card}
 
-The hub needs enough information to help a reader choose safely:
+The person who maintains a toolkit supplies its versions, platforms, and limits. The handbook maintainer checks that information and updates the toolkit's entry. Readers use the entry to decide whether the toolkit fits their needs:
 
 | Field | What to record |
 |---|---|
@@ -71,7 +71,7 @@ Suppose the PDF toolkit adds a new Word exporter.
 
 **Inspectable evidence:** the spoke’s release notes and tested setup remain authoritative. The hub card records only the current supported release and links to its guide.
 
-**Human decision:** the handbook maintainer decides whether the change affects a durable concept. If not, only the version and status card change.
+The handbook maintainer decides whether the new exporter changes what the handbook teaches. If the underlying advice still applies, the maintainer only updates the toolkit's entry.
 
 ## Prevent hidden coupling {#c31-coupling}
 

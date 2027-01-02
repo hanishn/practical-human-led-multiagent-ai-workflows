@@ -8,9 +8,7 @@ last_tested: "2026-12-23"
 
 # Present Information People Can Understand and Review
 
-Review is often the narrowest part of a workflow that uses agents. Several agents can produce changes faster than one person can understand them. The workflow is incomplete when you cannot find the result, compare alternatives, or see what decision is being requested.
-
-You will learn how to present the work so another person can understand it without studying the automation behind it.
+Three agents can send you three reports about one change. You still need to know what changed and whether you can accept it. Have the lead agent put the result, the evidence, and any open decision in one place. A person reviewing the work should be able to start there.
 
 ## Begin with the decision a person must make {#c25-01}
 
@@ -107,6 +105,8 @@ reviewed_on: YYYY-MM-DD
 ```
 
 Allow comments on text, screenshots, diagrams, and test steps where practical. Preserve partial reviews without describing them as complete approval. Provide explicit save, resume, reset, undo, and export behavior in a review tool.
+
+The reviewer writes the comment and the tool saves or exports it. The lead agent reads the export and routes each requested change to the working agent. The reviewer checks the revised item. Approval is a separate decision made by the person with that authority.
 
 For a browser checklist, let the reviewer attach a comment to a specific step or image. If you use a right-click menu, offer a visible control and a keyboard route for the same action. Give the reviewer a place to see all comments and a way to copy or export them as JSON. Confirm what reset clears so a reviewer can save their work first.
 

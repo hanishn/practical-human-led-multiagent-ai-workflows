@@ -104,7 +104,7 @@ flowchart TD
 
 ## Package the reusable application toolkit {#c21-07}
 
-A reusable toolkit should contain adapter scripts, an agent skill, and safe example assets. Add version notes, expected outputs, tests, recovery steps, and license information. Keep application-specific detail in that toolkit repository and link to it from the handbook.
+The toolkit maintainer keeps the adapter scripts, agent skill, and safe examples together. The agent reads the skill to choose the right script. The script writes to the agreed output folder and saves its log. A reviewer opens the result in the application or checks a preview. You decide what is ready to share.
 
 ## Give feedback on this chapter
 

@@ -93,11 +93,11 @@ An agent reports, “All tests passed.” The report does not name a commit or f
 
 Ask to see the saved version and the result of its checks. The agent discovers that it ran the check before the latest edit. The exit code was real, but it described the wrong version.
 
-Run the check again against the exact saved version and keep the result. You can then decide whether the check covers the behavior that matters.
+Have the working agent run the check again against the exact saved version and save the result. You can then decide whether the check covers the behavior that matters.
 
 ## End with a useful handoff {#c08-handoff}
 
-A handoff should let a fresh session answer:
+The outgoing agent writes the handoff. The incoming agent reads it to resume, and you can use it to see which decisions are still open. It should answer:
 
 1. What is the goal?
 2. What is true now?

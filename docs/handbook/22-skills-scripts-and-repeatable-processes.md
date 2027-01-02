@@ -33,7 +33,7 @@ A reusable process is not complete until it has:
 7. a clean-folder reproduction test; and
 8. named decisions that require the project owner's approval.
 
-The process manifest makes these requirements machine-checkable. It should point to files rather than repeat their entire contents.
+The maintainer writes the guide for the person running the process and the skill for the agent. The script reads the inputs and writes the output. The verifier reads that output and writes its findings for a reviewer. The maintainer keeps the manifest current so the package checker can find each part. The project owner decides whether the package is ready to share.
 
 ## Separate judgment from repeatable mechanics {#c22-03}
 

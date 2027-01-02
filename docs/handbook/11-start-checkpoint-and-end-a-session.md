@@ -95,7 +95,7 @@ Suppose pages one through eleven pass and page twelve will not open. The agent r
 
 ## Have the lead agent learn from several sessions {#c11-metacognition}
 
-In our multi-agent projects the lead agent reviews dated logs from the workspaces it oversees. We also call this role the master coordinator. This periodic review is a form of **metacognition**. The lead looks at how the work was done and finds failures the team can prevent next time.
+In a multi-agent project, the lead agent reviews dated logs from the workspaces it oversees. This periodic review is a form of **metacognition**. The lead looks at how the work was done and finds failures the team can prevent next time.
 
 Set a cadence that fits your project, such as once a week or after several handoffs.
 
