@@ -14,7 +14,7 @@ You have a branch with changes to Chapter 12 and want someone to review it befor
 
 A **pull request** proposes merging changes from one branch into another. GitHub uses pull requests for discussion, line-by-line review, automated checks, and the final merge decision.[^github-about-prs]
 
-The pull-request author owns the explanation and evidence. The reviewer owns the judgment. A green check does not transfer either responsibility.
+The person or agent proposing the change drafts the pull-request body and links the evidence. An independent reviewer reads it alongside the changed files and records findings. If you own the destination branch, you decide whether to merge under the project's rules. Passing checks are part of the evidence for that decision.
 
 Lead with the result a reader or user will notice. Implementation details come after the reviewer understands the purpose.
 

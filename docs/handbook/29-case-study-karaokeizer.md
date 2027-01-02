@@ -53,7 +53,7 @@ This design stops when correctness is uncertain. It preserves the work already c
 
 The repository defines sonic, transcript, lexical, alignment, pitch, and rendered-player gates. It also requires an independent per-track separation review because stem reconstruction cannot prove that an accompaniment is free of vocals.[^karaoke-readme]
 
-A person listens where automation cannot establish correctness. The reviewer decides whether words match the authorized reference or audible vocal, whether leakage is acceptable, and whether the player is readable in use.
+The tools produce the draft audio, timing data, and player. The assigned reviewer listens, reads along, and records where the draft diverges from the authorized reference or audible vocal. The reviewer checks whether leftover vocals or player layout affect use. The project owner decides whether the reviewed version is acceptable and may be shared.
 
 The public process also draws a rights boundary. Source audio is never committed or deleted. Tests use synthetic fixtures rather than the private album used during development.
 

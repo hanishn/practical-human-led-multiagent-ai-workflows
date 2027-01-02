@@ -1,13 +1,11 @@
 ---
-title: "Appendix K: Reader-Facing Coverage Map"
-description: "Where to find each concept, practice, example, and platform path"
+title: "Appendix K: Topic Index"
+description: "Find handbook sections, examples, templates, and platform instructions by topic"
 status: "draft"
 last_tested: "2026-12-23"
 ---
 
-# Reader-Facing Coverage Map
-
-Use this map when you know what you need but not which chapter owns it.
+# Topic Index
 
 ## Learn the foundations
 
@@ -71,16 +69,14 @@ Windows 11 with PowerShell is the primary path. Mac examples use Bash. Windows u
 | Why did the workflow fail? | Appendix I |
 | Which sources and versions were tested? | Sources and tested versions |
 
-## Coverage by concern {#coverage-by-concern}
-
-Use the links below to go straight to the section that answers your question. For feedback tools, the handbook includes a worked checklist and export example you can adapt.
+## Find a topic {#coverage-by-concern}
 
 ### Session continuity and startup {#audit-continuity}
 
-| Concern | Where it is addressed |
+| Topic | Handbook sections |
 | --- | --- |
 | Interruptions, lost context, compression, and recency bias | [What ends a session](../handbook/09-why-sessions-forget.md#c09-failures) · [Context limits](../handbook/09-why-sessions-forget.md#c09-limits) · [Recency](../handbook/09-why-sessions-forget.md#c09-recency) |
-| Canonical instructions and a practice-based example | [Owner rules and example](../handbook/10-the-continuity-file-set.md#c10-canonical) |
+| Set and update standing project rules | [Owner rules and startup file example](../handbook/10-the-continuity-file-set.md#c10-canonical) |
 | Workspace startup directions, role files, and context selection | [Workspace start](../handbook/10-the-continuity-file-set.md#c10-start) · [Persona](../handbook/10-the-continuity-file-set.md#c10-persona) · [Context for an assignment](../handbook/14-delegate-without-losing-control.md#c14-04) |
 | Who reads and writes the startup, handoff, and dated notes | [Reader and writer table](../handbook/10-the-continuity-file-set.md#c10-purpose) · [Handoff example](../handbook/10-the-continuity-file-set.md#c10-next) · [Dated notes](../handbook/10-the-continuity-file-set.md#c10-notes) · [Copyable templates](f-continuity-templates.md) |
 | Memory cultivation, allowed write locations, and disk use | [Memory and storage](../handbook/10-the-continuity-file-set.md#c10-memory) · [Caches and generated files](../handbook/20-connect-local-models-and-visual-workflows.md#c20-06) |
@@ -90,7 +86,7 @@ Use the links below to go straight to the section that answers your question. Fo
 
 ### Coordination, session design, and model choice {#audit-coordination}
 
-| Concern | Where it is addressed |
+| Topic | Handbook sections |
 | --- | --- |
 | Child agents, clones, independent context, personas, and specialists | [Kinds of agent](../handbook/12-from-one-agent-to-a-team.md#c12-04) · [Shared context](../handbook/12-from-one-agent-to-a-team.md#c12-05) · [Review roles](../handbook/15-review-adversarially.md#c15-03) |
 | Lead agent creates workspaces and assignments | [Workspace and work package](../handbook/13-the-coordinator-pattern.md#c13-02) · [Assignment example](../handbook/14-delegate-without-losing-control.md#c14-04) |
@@ -108,7 +104,7 @@ Use the links below to go straight to the section that answers your question. Fo
 
 ### Shells, files, repositories, and skills {#audit-repositories}
 
-| Concern | Where it is addressed |
+| Topic | Handbook sections |
 | --- | --- |
 | Plain text, Markdown, web formats, structured data, and schemas | [File formats and schemas](d-file-formats-and-schemas.md) |
 | Versioned builds and clean versus incremental builds | [Build evidence](../handbook/22-skills-scripts-and-repeatable-processes.md#c22-05) · [Versions and releases](../handbook/32-releases-contributions-and-maintenance.md#c32-branches) |
@@ -123,7 +119,7 @@ Use the links below to go straight to the section that answers your question. Fo
 
 ### Writing, ground truth, verification, and decisions {#audit-review}
 
-| Concern | Where it is addressed |
+| Topic | Handbook sections |
 | --- | --- |
 | Plain, self-contained prose, defined terms, and glossary | [Readable prose](../handbook/25-present-information-humans-can-understand-and-review.md#c25-04) · [Glossary](../reference/glossary.md) · [Voice rules](../processes/review-human-facing-document.md#voice-and-audience-contract) |
 | Prose checking, punctuation and run-ons, and separate review passes | [Prose review procedure](../processes/review-human-facing-document.md#repeatable-procedure) · [Review passes](../handbook/15-review-adversarially.md#c15-05) · [Build terms](../handbook/22-skills-scripts-and-repeatable-processes.md#c22-05) |

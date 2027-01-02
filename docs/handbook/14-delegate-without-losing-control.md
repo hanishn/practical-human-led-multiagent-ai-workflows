@@ -86,7 +86,7 @@ Evidence: URL, access time, page title, and relevant official statement
 Stop when: a link requires credentials or the intended replacement is ambiguous
 ```
 
-The assignment supplies the information needed for this job. It does not dump an entire session transcript into the specialist's context.
+The lead agent writes this assignment. The research agent reads it and writes the link report. The lead uses the report to decide what change to propose or which question to bring to you.
 
 ## Define ownership and completion separately {#c14-05}
 
@@ -166,7 +166,7 @@ The writer later proposes the replacement. A tester runs the command in a clean 
 
 ## Mark a blocked decision clearly {#c14-10}
 
-When work cannot continue safely, return a small decision packet:
+When an agent cannot continue within the assignment, have it write down the blocker for the lead agent. The lead checks the evidence and brings you a short decision request:
 
 ```text
 DECISION NEEDED

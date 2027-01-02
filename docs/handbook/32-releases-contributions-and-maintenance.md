@@ -20,7 +20,7 @@ Do not describe the main branch as stable unless every accepted change passes th
 
 ## Keep a useful changelog {#c32-changelog}
 
-Write changes for readers, not only for commit authors. Group them under plain headings such as Added, Changed, Fixed, Security, and Removed.
+Have the maintainer draft release notes for people using the toolkit. The maintainer can ask an agent to collect changes from merged proposals and checks. A reviewer verifies that the notes describe the version being released, and the project owner approves publication. Group changes under plain headings such as Added, Changed, Fixed, Security, and Removed.
 
 A useful entry says what changed and who must act:
 

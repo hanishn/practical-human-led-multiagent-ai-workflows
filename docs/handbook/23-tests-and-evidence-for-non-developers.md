@@ -51,6 +51,8 @@ Useful evidence includes:
 
 A hash is a calculated identifier for a file. Matching hashes are strong evidence that two file copies are identical, but they do not prove the file is correct or safe.
 
+The script can write logs and reports, or the agent that ran the check can save them. Have the working agent label the result with the exact version it tested. The independent reviewer reads the evidence and records any claims it cannot verify. You decide whether the evidence covers the result you care about.
+
 ## A successful command does not prove a successful result {#c23-04}
 
 An exit code reports how a program says it ended. Zero commonly means that the program did not report an error. It does not prove that the correct files were processed or that the output is useful.
@@ -95,12 +97,12 @@ Preserve partial results. “Three of five items passed; two not reviewed” is 
 
 Give the agent the exact version to review, the expected behavior, and any known risks. Ask it to draft the checklist and leave observations and verdicts blank until somebody runs the checks. For example:
 
-> Draft checks a new reader can perform on the offline handbook without a terminal. Start at the home page and follow the coverage map to the instructions on restarting a session. For each check, give the starting point and one action. Add the expected result and leave space for evidence.
+> Draft checks a new reader can perform on the offline handbook without a terminal. Start at the home page and follow the topic index to the instructions on restarting a session. For each check, give the starting point and one action. Add the expected result and leave space for evidence.
 
 | Check | Starting point | Action | Expected result | Verdict and evidence |
 |---|---|---|---|---|
-| NAV-01 | Local home page open in a browser | Follow the link to the coverage map | The map opens with section links | Not reviewed |
-| NAV-02 | Coverage map open | Follow the link about recovering a stale handoff | The recovery section opens in Chapter 11 | Not reviewed |
+| NAV-01 | Local home page open in a browser | Follow the link to the topic index | The topic index opens with section links | Not reviewed |
+| NAV-02 | Topic index open | Follow the link about recovering a stale handoff | The recovery section opens in Chapter 11 | Not reviewed |
 
 Run the checks yourself when they depend on judgment. Use [the feedback guidance](25-present-information-humans-can-understand-and-review.md#c25-08) if you want the checklist to collect comments in a browser.
 

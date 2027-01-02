@@ -30,15 +30,16 @@ Run the same Bash command from the repository's WSL path.
 
 ## Outputs and evidence
 
+- The handbook author edits the Markdown in `docs/`. The build script reads those sources and writes the generated site.
 - `site/index.html` is the handbook start page.
-- `site/search.json` is the generated search index.
+- The site generator writes `site/search.json` for the search interface.
 - The verifier checks required pages, diagrams, glossary tooltips, comprehension checks, and citations.
-- The build must end with `Site verification passed` and the verified site path.
+- The person or agent running the build saves the verification result. The reviewer opens the generated pages alongside the relevant source changes.
 
 ## Safe recovery
 
 If dependency installation fails, keep the Markdown sources unchanged, confirm Python and network access, and rerun the build. The generated `site/` directory is disposable; the Markdown under `docs/` remains the source of truth.
 
-## Human gate
+## Approval before publication
 
-Automated verification proves structural requirements, not readability. A human must open the generated site and approve its voice, layout, diagrams, and usability before publication.
+The verifier checks structural requirements. A reviewer checks the generated site's voice, layout, diagrams, and usability. The project owner decides whether to publish that reviewed version.

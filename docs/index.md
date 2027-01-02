@@ -17,11 +17,11 @@ This handbook teaches a practical way to direct AI work without pretending that 
 
 [Open the **Glossary**](reference/glossary.md){ .md-button }
 
-[Find where each topic is covered](appendices/k-reader-facing-coverage-map.md#coverage-by-concern){ .md-button }
+[Browse the topic index](appendices/k-reader-facing-coverage-map.md#coverage-by-concern){ .md-button }
 
 !!! note "Who this is for"
 
-    The primary reader is comfortable using a Windows PC but is not assumed to know programming, Git, GitHub, terminals, LLMs, or agents.
+    If you're comfortable finding files and installing applications on a Windows PC, you can start here. The handbook introduces terminals, Git, GitHub, language models, and agents as you need them.
 
 ## What the handbook will help you do
 
@@ -44,17 +44,6 @@ Read Parts I through III in order if this is your first agent-assisted project. 
 - Part X turns the method into an adaptable toolkit.
 - The appendices provide commands, templates, safety rules, and troubleshooting help.
 
-## Current publication status
+## Read the handbook offline
 
-| Item | Status |
-| --- | --- |
-| Markdown source | Available |
-| Multi-page HTML build | Available |
-| Search and navigation | Available |
-| Glossary tooltips | Available |
-| Mermaid diagrams | Available |
-| Windows build script | Available |
-| Mac Bash and Windows WSL build script | Available |
-| Full handbook draft | Available |
-| Independent adversarial and visual review | Passed; release-blocking findings resolved |
-| Public release | v1.0 approved |
+The [build guide](processes/build-documentation.md) shows how to generate the HTML on Windows, macOS, or Windows Subsystem for Linux. Open `site/index.html` from the generated folder when you want to read the handbook locally.

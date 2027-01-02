@@ -61,7 +61,7 @@ toolkit-name/
 `-- docs/
 ```
 
-The README explains the shortest safe path. Scripts perform repeatable actions. Skills tell an agent when and how to use those scripts. Examples contain only synthetic or cleared material. Tests include a known-good case and a known-bad case.
+The maintainer writes the README for someone trying the toolkit. A working agent reads the skill and uses the scripts on safe example inputs. The tests check a known-good case and a known-bad case. An independent reviewer can use those examples to check the instructions and the result before you decide whether to share the toolkit.
 
 ## Worked example: the preview packager {#c30-example}
 

@@ -379,7 +379,7 @@ Human control does not mean watching every keystroke. It means setting boundarie
 
 ## See the complete recipe workflow
 
-The agent has finished its allowed work. It gives you this review packet:
+The link checker reports which links responded. The agent reads that report and brings you a summary alongside its proposed edits. Here is what you receive:
 
 ```text
 PROPOSED CHANGES

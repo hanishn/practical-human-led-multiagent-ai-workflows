@@ -47,7 +47,7 @@ This is stronger than looking at one attractive screenshot. The same rule can ru
 
 ## What the checks show—and what a person still decides {#c27-decision}
 
-Useful review material includes the generated project, runtime result, screenshot, region report, and package index. A reviewer can trace a dashboard result back to those files.
+The generator writes the Godot project. The test and capture scripts produce the runtime result, screenshot, and region checks. A reviewer uses the dashboard to find those records and opens the screenshot to check what the player would see.
 
 A zero-failure count cannot tell you whether the composition is readable, whether the chosen baseline is appropriate, or whether a public package contains only intended files. A person still has to make those judgments.
 

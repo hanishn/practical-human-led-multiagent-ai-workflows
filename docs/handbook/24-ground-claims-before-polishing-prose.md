@@ -37,7 +37,7 @@ Current facts need dates. Software behavior, prices, licenses, model names, and 
 | CLM-02 | Library A is easier for beginners | Judgment | comparison notes | label as recommendation |
 | CLM-03 | No files leave the computer | Fact | network design and test | verify |
 
-The ledger can be a Markdown table or structured file. Its purpose is to make unsupported certainty visible.
+The person or agent drafting the document writes this list in a table or structured file. An independent reviewer checks that each source supports the claim it is attached to. You decide what to do with uncertain claims that matter to the result.
 
 For a document people will rely on, check each substantive claim in the working draft before polishing it. Record the test or source that supports it. If you cannot support a claim, qualify it, mark it for review, or remove it. When you rewrite for the reader, keep citations close to the claims they support.
 
